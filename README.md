@@ -10,9 +10,12 @@ I build projects to explore how AI can be applied to practical problems and to d
 
 ### 01 / Quarantine Triage AI
 
-A computer vision project exploring image classification using deep learning.
+A machine learning triage system inspired by Quarantine Zone,
+comparing classification models to assess infection risk
+from observed symptoms. Implements risk-based decision
+thresholds to prioritise recall and minimise false negatives.
 
-`Python` · `Machine Learning` · `Computer Vision`
+`Python` · `Scikit-learn` · `Machine Learning` · `Model Evaluation`
 
 [View project](https://github.com/by-luc/quarantine-triage-ai)
 
