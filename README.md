@@ -1,4 +1,4 @@
-![byluc. — Artificial Intelligence / Software Engineering](assets/header.svg)
+![byluc. — Artificial Intelligence / Software Engineering](header.svg)
 
 ## About
 
